@@ -1,0 +1,15 @@
+E:\ee\BackEnd\PRN231-Assignment02-Bookstore\BusinessObject\bin\Debug\net6.0\appsettings.json
+E:\ee\BackEnd\PRN231-Assignment02-Bookstore\BusinessObject\bin\Debug\net6.0\BhnDataAccess.deps.json
+E:\ee\BackEnd\PRN231-Assignment02-Bookstore\BusinessObject\bin\Debug\net6.0\BhnDataAccess.runtimeconfig.json
+E:\ee\BackEnd\PRN231-Assignment02-Bookstore\BusinessObject\bin\Debug\net6.0\BhnDataAccess.dll
+E:\ee\BackEnd\PRN231-Assignment02-Bookstore\BusinessObject\bin\Debug\net6.0\BhnDataAccess.pdb
+E:\ee\BackEnd\PRN231-Assignment02-Bookstore\BusinessObject\obj\Debug\net6.0\BhnDataAccess.csproj.AssemblyReference.cache
+E:\ee\BackEnd\PRN231-Assignment02-Bookstore\BusinessObject\obj\Debug\net6.0\BhnDataAccess.GeneratedMSBuildEditorConfig.editorconfig
+E:\ee\BackEnd\PRN231-Assignment02-Bookstore\BusinessObject\obj\Debug\net6.0\BhnDataAccess.AssemblyInfoInputs.cache
+E:\ee\BackEnd\PRN231-Assignment02-Bookstore\BusinessObject\obj\Debug\net6.0\BhnDataAccess.AssemblyInfo.cs
+E:\ee\BackEnd\PRN231-Assignment02-Bookstore\BusinessObject\obj\Debug\net6.0\BhnDataAccess.csproj.CoreCompileInputs.cache
+E:\ee\BackEnd\PRN231-Assignment02-Bookstore\BusinessObject\obj\Debug\net6.0\BhnDataAccess.dll
+E:\ee\BackEnd\PRN231-Assignment02-Bookstore\BusinessObject\obj\Debug\net6.0\refint\BhnDataAccess.dll
+E:\ee\BackEnd\PRN231-Assignment02-Bookstore\BusinessObject\obj\Debug\net6.0\BhnDataAccess.pdb
+E:\ee\BackEnd\PRN231-Assignment02-Bookstore\BusinessObject\obj\Debug\net6.0\BhnDataAccess.genruntimeconfig.cache
+E:\ee\BackEnd\PRN231-Assignment02-Bookstore\BusinessObject\obj\Debug\net6.0\ref\BhnDataAccess.dll
